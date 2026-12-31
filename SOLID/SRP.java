@@ -1,4 +1,6 @@
-/*
+package SOLID;
+
+/* 
 S - SINGLE RESPONSIBILITY PRINCIPLE (SRP)
 
 Purpose:
