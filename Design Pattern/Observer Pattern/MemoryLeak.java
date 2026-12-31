@@ -1,4 +1,4 @@
-
+// Subject apni observer list mein objects ke references hold karta hai. User application se chala gaya, lekin observer unsubscribe nahi hua.
 import java.lang.ref.WeakReference;
 import java.util.*;
 

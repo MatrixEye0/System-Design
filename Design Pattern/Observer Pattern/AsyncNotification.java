@@ -1,4 +1,4 @@
-
+// Agar ek observer notification process karne mein 5 seconds leta hai, toh synchronous notification mein next observer ko wait karna padega.
 import java.util.*;
 import java.util.concurrent.*;
 

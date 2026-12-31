@@ -1,4 +1,4 @@
-
+// Multiple threads simultaneously observers ko add, remove aur notify kar rahe hain. Normal ArrayList use karne par concurrency issues aa sakte hain.
 import java.util.concurrent.CopyOnWriteArrayList;
 
 // Observer interface
