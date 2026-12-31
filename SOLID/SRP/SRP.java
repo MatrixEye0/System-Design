@@ -1,4 +1,4 @@
-package SOLID;
+package SOLID.SRP;
 
 /* 
 S - SINGLE RESPONSIBILITY PRINCIPLE (SRP)
