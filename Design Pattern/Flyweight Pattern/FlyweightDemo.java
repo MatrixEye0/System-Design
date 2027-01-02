@@ -40,13 +40,13 @@ class TreeType implements Tree {
 
     private String type;
     private String color;
-    private String texture;
+    //private String texture;
 
     TreeType(String type, String color, String texture) {
 
         this.type = type;
         this.color = color;
-        this.texture = texture;
+       // this.texture = texture;
 
         System.out.println("Creating TreeType: " + type);
     }
